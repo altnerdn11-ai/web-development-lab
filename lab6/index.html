@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="mn" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 6 - Зургийн цомог портал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21"></path>
+                </svg>
+                <span>PhotoPortal</span>
+            </a>
+
+            <nav class="navbar" aria-label="Үндсэн цэс">
+                <ul class="nav-links">
+                    <li><a href="#gallery" class="active">Зургийн цомог</a></li>
+                    <li><a href="#video-section">Видео</a></li>
+                    <li><a href="#map-section">Байршил</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-btn" aria-label="Өнгөний горим солих">
+                <span id="theme-text">Dark горим</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="gallery" class="gallery-section">
+            <div class="section-header">
+                <h1>Миний зургийн цомог</h1>
+                <p>Карт дээр хулганаа аваачих эсвэл "Дэлгэрэнгүй" товчийг дарж эргүүлнэ үү.</p>
+            </div>
+
+            <div class="gallery-grid">
+                
+                <!-- Карт 1 -->
+                <article class="flip-card" style="--i: 0;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo1.jpg" alt="Зураг 1">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 1</span>
+                                <h3>Хөвсгөл нуурын өглөө</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Хөвсгөл нуурын өглөө</h3>
+                            <p><strong>Зурагчин:</strong> Б. Баяр</p>
+                            <p><strong>Камер:</strong> Sony A7 IV</p>
+                            <p class="desc">Өглөөний манан татсан нуурын мандал дээр тусах нарны туяа.</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карт 2 -->
+                <article class="flip-card" style="--i: 1;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo2.jpg" alt="Зураг 2">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 2</span>
+                                <h3>Алтай таван богд</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Алтай таван богд</h3>
+                            <p><strong>Зурагчин:</strong>  Б. Баяр</p>
+                            <p><strong>Камер:</strong> Canon EOS R5</p>
+                            <p class="desc">Тэнгэрийн заадас болон мөнх цаст оргилын хослол.</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карт 3 -->
+                <article class="flip-card" style="--i: 2;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo3.jpg" alt="Зураг 3">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 3</span>
+                                <h3>Улаанбаатарын мөнгөн үдэш</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Улаанбаатарын үдэш</h3>
+                            <p><strong>Зурагчин:</strong> Г. Тэмүүлэн</p>
+                            <p><strong>Камер:</strong> Nikon Z7 II</p>
+                            <p class="desc">Хотын төвийн өндөр барилгууд ба гэрлэн зураглал.</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карт 4 -->
+                <article class="flip-card" style="--i: 3;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo4.jpg" alt="Зураг 4">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 4</span>
+                                <h3>Цагаан суварга</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Цагаан суварга</h3>
+                            <p><strong>Зурагчин:</strong> Б. Болд</p>
+                            <p><strong>Камер:</strong> Fujifilm X-T5</p>
+                            <p class="desc">Сэтгэлд үлдсэн Цагаан суварга, Их газрын чулуу</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карт 5 -->
+                <article class="flip-card" style="--i: 4;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo5.jpg" alt="Зураг 5">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 5</span>
+                                <h3>Богд хан уулын ой</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Богд хан уулын ой</h3>
+                            <p><strong>Зурагчин:</strong> О. Ану</p>
+                            <p><strong>Камер:</strong> Sony A7C</p>
+                            <p class="desc">Дэлхийн анхны Дархан цаазат уул буюу Богд хан уул</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карт 6 -->
+                <article class="flip-card" style="--i: 5;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="img/photo6.jpg" alt="Зураг 6">
+                            <div class="card-overlay">
+                                <span class="badge">Цомог 6</span>
+                                <h3>Тэрэлжийн хийд</h3>
+                                <button type="button" class="flip-btn">Дэлгэрэнгүй &circlearrowright;</button>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Тэрэлжийн хавцал</h3>
+                            <p><strong>Зурагчин:</strong> Д. Сарнай</p>
+                            <p><strong>Камер:</strong> Canon EOS R6</p>
+                            <p class="desc"> Улаанбаатар хотоос зүүн хойш 70 км зайд оршдог</p>
+                            <button type="button" class="flip-btn back-btn">Буцах &circlearrowleft;</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="media-grid">
+            <div id="video-section" class="media-box">
+                <h2>Аяллын богино бичлэг</h2>
+                <p>Монгол хадмал орчуулгатай (CC) видео</p>
+                <div class="video-wrapper">
+                    <video controls preload="metadata" poster="img/photo1.jpg">
+                        <source src="video/clip.mp4" type="video/mp4">
+                        <source src="video/clip.webm" type="video/webm">
+                        <track src="video/clip.mn.vtt" kind="subtitles" srclang="mn" label="Монгол хадмал" default>
+                    </video>
+                </div>
+            </div>
+
+            <div id="map-section" class="media-box">
+                <h2>Үзэсгэлэнгийн байршил</h2>
+                <p>Улаанбаатар хот, Сүхбаатарын талбай</p>
+                <div class="iframe-wrapper">
+                    <iframe 
+                        title="Улаанбаатар хотын газрын зураг"
+                        src="https://openstreetmap.org" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
