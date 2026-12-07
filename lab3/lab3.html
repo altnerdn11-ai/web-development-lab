@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 2 - Бүртгэлийн хуудас</title>
+    
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page-wrapper">
+        <section class="reg-card">
+            
+            <span class="badge-top">Лаборатори №2</span>
+
+            <header class="card-header">
+                <h1 class="heading-main">Шинэ бүртгэл үүсгэх</h1>
+                <p class="heading-sub">Доорх мэдээллийг үнэн зөв бөглөнө үү</p>
+            </header>
+
+            <form class="reg-form" action="#" method="POST">
+                
+                <div class="input-group">
+                    <label class="input-label" for="fullname">Овог, нэр</label>
+                    <input class="input-field" type="text" id="fullname" name="fullname" placeholder="Жнь: Доржийн Бат" required>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" for="email">Цахим шуудан</label>
+                    <input class="input-field" type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label class="input-label" for="password">Нууц үг</label>
+                        
+                        <div class="tooltip-wrapper">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-box">
+                                Хамгийн багадаа 8 тэмдэгт, том жижиг үсэг, тоо орсон байх ёстой.
+                            </div>
+                        </div>
+                    </div>
+                    <input class="input-field" type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" for="department">Салбар / Тэнхим</label>
+                    <select class="input-field input-select" id="department" name="department">
+                        <option value="" disabled selected>Сонгоно уу...</option>
+                        <option value="cs">Компьютерийн ухаан</option>
+                        <option value="it">Мэдээллийн технологи</option>
+                        <option value="se">Программ хангамж</option>
+                    </select>
+                </div>
+
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-submit">Бүртгүүлэх</button>
+                    <button type="reset" class="btn btn-clear">Арилгах</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
+
+
