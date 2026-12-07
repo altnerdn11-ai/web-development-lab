@@ -1,0 +1,55 @@
+$colors-light: (
+  'bg-page': #f8fafc,
+  'bg-surface': #ffffff,
+  'bg-card-back': #1e293b,
+  'text-primary': #0f172a,
+  'text-secondary': #475569,
+  'accent': #2563eb,
+  'border': #e2e8f0
+);
+
+$colors-dark: (
+  'bg-page': #0b1120,
+  'bg-surface': #1e293b,
+  'bg-card-back': #0f172a,
+  'text-primary': #f1f5f9,
+  'text-secondary': #94a3b8,
+  'accent': #3b82f6,
+  'border': #334155
+);
+
+$radii: (
+  'sm': 6px,
+  'md': 8px,
+  'lg': 10px,
+  'xl': 16px
+);
+
+$breakpoints: (
+  'sm': 600px,
+  'md': 900px
+);
+
+$spacings: (
+  '1': 8px,
+  '2': 16px,
+  '3': 24px,
+  '4': 32px
+);
+
+:root {
+  @each $name, $value in $colors-light {
+    --#{$name}: #{$value};
+  }
+  @each $name, $value in $radii {
+    --radius-#{$name}: #{$value};
+  }
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  @each $name, $value in $colors-dark {
+    --#{$name}: #{$value};
+  }
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+}

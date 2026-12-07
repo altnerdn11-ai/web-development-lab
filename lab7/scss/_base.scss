@@ -1,0 +1,30 @@
+@use 'functions' as *;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: rem(1200);
+  margin: 0 auto;
+  padding: 0 rem(20);
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(rem(30)); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .flip-card { opacity: 1 !important; }
+}

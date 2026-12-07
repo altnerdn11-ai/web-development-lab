@@ -1,0 +1,15 @@
+@use 'sass:math';
+@use 'sass:color';
+
+@function rem($px, $base: 16) {
+  @return math.div($px, $base) * 1rem;
+}
+
+@function contrast($bg-color) {
+  $luminance: color.channel($bg-color, 'lightness', $space: hsl);
+  @if $luminance > 55% {
+    @return #0f172a;
+  } @else {
+    @return #ffffff;
+  }
+}

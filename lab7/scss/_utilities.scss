@@ -1,0 +1,7 @@
+@use 'tokens' as *;
+
+@each $key, $val in $spacings {
+  .mt-#{$key} { margin-top: $val; }
+  .mb-#{$key} { margin-bottom: $val; }
+  .p-#{$key}  { padding: $val; }
+}

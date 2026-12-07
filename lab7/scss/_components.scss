@@ -1,0 +1,92 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
+.theme-btn {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  padding: rem(8) rem(14);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.flip-card {
+  height: rem(350);
+  perspective: 1000px;
+  opacity: 0;
+  animation: fadeSlideUp 0.6s ease forwards;
+  animation-delay: calc(var(--i) * 120ms);
+
+  &__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s ease;
+    transform-style: preserve-3d;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow);
+  }
+
+  &:hover &__inner,
+  &--flipped &__inner { transform: rotateY(180deg); }
+
+  &__front, &__back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+
+  &__img { width: 100%; height: 100%; object-fit: cover; }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent 60%);
+    color: #ffffff;
+    padding: rem(20);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+  }
+
+  &__badge {
+    background-color: var(--accent);
+    color: contrast(#2563eb);
+    font-size: rem(12);
+    padding: rem(4) rem(10);
+    border-radius: var(--radius-sm);
+    margin-bottom: rem(8);
+  }
+
+  &__back {
+    background-color: var(--bg-card-back);
+    color: contrast(#1e293b);
+    transform: rotateY(180deg);
+    padding: rem(24);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: rem(10);
+  }
+
+  &__back-title { color: #60a5fa; }
+  &__desc { font-size: rem(14); color: #cbd5e1; margin: rem(6) 0 rem(12); }
+
+  &__btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: rem(8) rem(14);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    &:hover { background-color: var(--accent); }
+    &--back { align-self: flex-start; }
+  }
+}
