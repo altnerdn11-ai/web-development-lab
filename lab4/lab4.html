@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 4 - Flexbox & CSS Grid Layout</title>
+    
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <link rel="stylesheet" href="lab4.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Tech<span>Blog</span></a>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Нүүр</a></li>
+                    <li><a href="#">Хичээлүүд</a></li>
+                    <li><a href="#">Нийтлэл</a></li>
+                    <li><a href="#">Төслүүд</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" class="btn-login">Нэвтрэх</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container page-layout">
+        
+        <main class="main-content">
+            <div class="section-header">
+                <h2>Сүүлийн үеийн нийтлэлүүд</h2>
+                <p>Вэб хөгжүүлэлт болон дизайны шилдэг зөвлөгөөнүүд</p>
+            </div>
+
+            <div class="card-grid">
+                
+                <article class="card">
+                    <div class="card-badge">CSS Grid</div>
+                    <h3 class="card-title">CSS Grid системийг эхнээс нь сурах</h3>
+                    <p class="card-text">Хоёр хэмжээст (мөр ба багана) вэб бүтцийг хялбархан зохион байгуулах үндсэн аргууд.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.07</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Flexbox</div>
+                    <h3 class="card-title">Flexbox ашиглан цэс (Navbar) хийх</h3>
+                    <p class="card-text">justify-content болон align-items ашиглан элементүүдийг тэгш хэмтэй байрлуулах заавар.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.05</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">UI/UX</div>
+                    <h3 class="card-title">Өнгө ба Фонт сонгох зарчим</h3>
+                    <p class="card-text">Хэрэглэгчийн нүдэнд ээлтэй, цэгцтэй вэб дизайн бүтээхэд анхаарах чухал дүрмүүд.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.03</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">HTML5</div>
+                    <h3 class="card-title">Semantic HTML гэж юу вэ?</h3>
+                    <p class="card-text">Хайлтын систем (SEO) болон дэлгэц уншигчид ээлтэй цэвэр код бичих стандарт.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.01</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Git & GitHub</div>
+                    <h3 class="card-title">GitHub Pages дээр вэб байршуулах</h3>
+                    <p class="card-text">Өөрийн хийсэн статик вэб сайтыг үнэ төлбөргүй интернэтэд байршуулах алхмууд.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.11.28</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Responsive</div>
+                    <h3 class="card-title">Гар утсанд ээлтэй дизайн</h3>
+                    <p class="card-text">Бүх төрлийн дэлгэцийн хэмжээнд автоматаар зохицож харагдах вэб бүтэц.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.11.25</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Ангилал</h3>
+                <ul class="category-list">
+                    <li><a href="#"><span>HTML & CSS</span> <span class="count">12</span></a></li>
+                    <li><a href="#"><span>JavaScript</span> <span class="count">8</span></a></li>
+                    <li><a href="#"><span>Вэб дизайн</span> <span class="count">5</span></a></li>
+                    <li><a href="#"><span>Git & GitHub</span> <span class="count">4</span></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Шинэ мэдээ авах</h3>
+                <p class="widget-desc">Долоо хоног бүрийн шинэ хичээлүүдийг имэйлээр хүлээн аваарай.</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Имэйл хаяг..." required>
+                    <button type="submit">Бүртгүүлэх</button>
+                </form>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 TechBlog. Лабораторийн ажил №4.</p>
+            <div class="footer-links">
+                <a href="#">Нууцлалын бодлого</a>
+                <a href="#">Үйлчилгээний нөхцөл</a>
+                <a href="#">Холбоо барих</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
