@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 5 - Responsive Вэб Хуудас</title>
+    
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <link rel="stylesheet" href="lab5.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Tech<span>Blog</span></a>
+
+            <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+            <label for="menu-checkbox" class="menu-toggle" aria-label="Цэс нээх">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Нүүр</a></li>
+                    <li><a href="#">Хичээлүүд</a></li>
+                    <li><a href="#">Нийтлэл</a></li>
+                    <li><a href="#">Төслүүд</a></li>
+                    <li class="mobile-only"><a href="#" class="btn-login">Нэвтрэх</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions desktop-only">
+                <a href="#" class="btn-login">Нэвтрэх</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container page-layout">
+        
+        <main class="main-content">
+            <div class="section-header">
+                <h2>Сүүлийн үеийн нийтлэлүүд</h2>
+                <p>Desktop (3 багана), Tablet (2 багана), Mobile (1 багана)</p>
+            </div>
+
+            <div class="card-grid">
+                
+                <article class="card">
+                    <div class="card-badge">Responsive</div>
+                    <h3 class="card-title">Mobile-First зарчим гэж юу вэ?</h3>
+                    <p class="card-text">Эхлээд жижиг дэлгэцэнд зориулж загварчлаад, дараа нь том дэлгэц рүү өргөтгөх аргачлал.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.07</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Media Queries</div>
+                    <h3 class="card-title">@media дүрмийг зөв ашиглах</h3>
+                    <p class="card-text">Дэлгэцийн өргөнөөс хамааран CSS загварыг өөрчлөх үндсэн breakpoint-ууд.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.05</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">UI/UX</div>
+                    <h3 class="card-title">Wireframe буюу эх макет зурах</h3>
+                    <p class="card-text">Код бичихээс өмнө вэб хуудасны бүтэц, элементүүдийн байршлыг төлөвлөх нь.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.03</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">CSS Grid</div>
+                    <h3 class="card-title">Уян хатан багана үүсгэх</h3>
+                    <p class="card-text">Хэвтээ скролл үүсгэхгүйгээр дэлгэцэнд багтах олон баганатай бүтэц хийх.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.12.01</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Flexbox</div>
+                    <h3 class="card-title">Гар утасны цэс (Hamburger Menu)</h3>
+                    <p class="card-text">Жижиг дэлгэц дээр цэсийг эвхэж, хэрэглэгч дарахад дэлгэгддэг болгох.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.11.28</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-badge">Тест</div>
+                    <h3 class="card-title">DevTools дээр дэлгэц шалгах</h3>
+                    <p class="card-text">Хөтчийн Inspect хэсгээс iPhone, iPad зэрэг төхөөрөмж дээр хэрхэн харагдахыг шалгах.</p>
+                    <div class="card-footer">
+                        <span class="card-date">2026.11.25</span>
+                        <a href="#" class="card-link">Унших &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Ангилал</h3>
+                <ul class="category-list">
+                    <li><a href="#"><span>HTML & CSS</span> <span class="count">12</span></a></li>
+                    <li><a href="#"><span>Responsive Web</span> <span class="count">8</span></a></li>
+                    <li><a href="#"><span>UI/UX Wireframe</span> <span class="count">5</span></a></li>
+                    <li><a href="#"><span>Git & GitHub</span> <span class="count">4</span></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Шинэ мэдээ авах</h3>
+                <p class="widget-desc">Долоо хоног бүрийн шинэ хичээлүүдийг имэйлээр хүлээн аваарай.</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Имэйл хаяг..." required>
+                    <button type="submit">Бүртгүүлэх</button>
+                </form>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 TechBlog. Лабораторийн ажил №5.</p>
+            <div class="footer-links">
+                <a href="#">Нууцлалын бодлого</a>
+                <a href="#">Үйлчилгээний нөхцөл</a>
+                <a href="#">Холбоо барих</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
