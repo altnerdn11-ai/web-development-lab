@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 02 - Бүртгэлийн Анкет</title>
+</head>
+<body>
+
+    <header>
+        <h1>Хэрэглэгчийн Бүртгэлийн Анкет</h1>
+        <p>Доорх талбаруудыг үнэн зөв бөглөж бүртгүүлнэ үү.</p>
+    </header>
+
+    <main>
+        <form action="#" method="POST">
+            
+            <div>
+                <label for="fullname">Овог, Нэр:</label><br>
+                <input type="text" id="fullname" name="fullname" 
+                       placeholder="Жишээ: Бат-Эрдэнэ Болд" 
+                       pattern="[А-Яа-яӨөҮүЁёA-Za-z\s\-]{2,50}" 
+                       title="Зөвхөн үсэг болон зураас ашиглана уу (2-50 тэмдэгт)" 
+                       required>
+            </div>
+            <br>
+
+            <div>
+                <label for="email">Имэйл хаяг:</label><br>
+                <input type="email" id="email" name="email" 
+                       placeholder="name@example.com" 
+                       required>
+            </div>
+            <br>
+
+            <div>
+                <label for="password">Нууц үг:</label><br>
+                <input type="password" id="password" name="password" 
+                       minlength="8" 
+                       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" 
+                       title="Хамгийн багадаа 8 тэмдэгт, 1 том үсэг, 1 жижиг үсэг, 1 тоо орсон байх ёстой" 
+                       required>
+            </div>
+            <br>
+
+            <div>
+                <label for="dob">Төрсөн огноо:</label><br>
+                <input type="date" id="dob" name="dob" max="2010-12-31" required>
+            </div>
+            <br>
+
+            <fieldset>
+                <legend>Хүйс:</legend>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Эрэгтэй</label><br>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Эмэгтэй</label><br>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Бусад</label>
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Сонирхол (Олныг сонгох боломжтой):</legend>
+                <input type="checkbox" id="coding" name="interests" value="coding">
+                <label for="coding">Програмчлал</label><br>
+
+                <input type="checkbox" id="design" name="interests" value="design">
+                <label for="design">График дизайн</label><br>
+
+                <input type="checkbox" id="sports" name="interests" value="sports">
+                <label for="sports">Спорт</label><br>
+
+                <input type="checkbox" id="reading" name="interests" value="reading">
+                <label for="reading">Ном унших</label>
+            </fieldset>
+            <br>
+
+            <div>
+                <label for="city">Оршин суугаа хот/аймаг:</label><br>
+                <select id="city" name="city" required>
+                    <option value="">-- Сонгоно уу --</option>
+                    <option value="ub">Улаанбаатар</option>
+                    <option value="darkhan">Дархан</option>
+                    <option value="erdenet">Эрдэнэт</option>
+                    <option value="other">Бусад аймаг</option>
+                </select>
+            </div>
+            <br>
+
+            <button type="submit">Бүртгүүлэх</button>
+            <button type="reset">Цэвэрлэх</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Веб програмчлал - Лабораторийн ажил 02</p>
+    </footer>
+
+</body>
+</html>
