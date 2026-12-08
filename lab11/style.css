@@ -1,0 +1,34 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+
+header { background: #1e293b; color: #fff; padding: 16px 0; }
+header .container { display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+
+.toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin: 20px 0; }
+.tabs { display: flex; gap: 8px; }
+.tab-btn { padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; cursor: pointer; font-weight: 600; color: #334155; }
+.tab-btn[aria-selected="true"] { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+.search-input { padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; min-width: 260px; font-size: 15px; }
+.echo-box { min-height: 24px; margin-bottom: 16px; color: #334155; font-size: 14px; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.card-img-btn { display: block; width: 100%; border: none; padding: 0; background: none; cursor: pointer; }
+.card-img-btn img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.card-body { padding: 16px; }
+.place { color: #475569; font-size: 14px; margin: 4px 0 12px; }
+.like-btn { padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f1f5f9; cursor: pointer; font-weight: 600; color: #0f172a; }
+.like-btn[aria-pressed="true"] { background: #fee2e2; border-color: #ef4444; color: #b91c1c; }
+
+dialog { margin: auto; border: none; border-radius: 16px; padding: 20px; max-width: 720px; width: 92%; background: #0f172a; color: #fff; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.8); }
+.lb-header { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+.lb-img { width: 100%; max-height: 65vh; object-fit: contain; border-radius: 8px; display: block; }
+.lb-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 12px; }
+.lb-btn { padding: 8px 14px; border-radius: 8px; border: 1px solid #475569; background: #1e293b; color: #fff; cursor: pointer; font-weight: 600; }
+
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаб 11 - DOM & Event (Tab, Lightbox, Like, XSS)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>PhotoPortal — Лаб 11</h1>
+            <span id="total-likes" aria-live="polite">Нийт таалагдсан: 0</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="toolbar">
+            <div id="category-tabs" class="tabs" role="tablist" aria-label="Зургийн ангилал">
+                <button type="button" role="tab" class="tab-btn" data-category="all" aria-selected="true" tabindex="0">Бүгд</button>
+                <button type="button" role="tab" class="tab-btn" data-category="nature" aria-selected="false" tabindex="-1">Байгаль</button>
+                <button type="button" role="tab" class="tab-btn" data-category="city" aria-selected="false" tabindex="-1">Хот</button>
+                <button type="button" role="tab" class="tab-btn" data-category="forest" aria-selected="false" tabindex="-1">Ой мод</button>
+            </div>
+
+            <input type="search" id="search-input" class="search-input" aria-label="Зураг хайх" placeholder="Зураг эсвэл газар хайх...">
+        </div>
+
+        <p id="search-echo" class="echo-box" aria-live="polite"></p>
+        <section id="gallery-grid" class="grid" aria-label="Зургийн цомог"></section>
+    </main>
+
+    <dialog id="photo-lightbox" aria-labelledby="lb-caption">
+        <div class="lb-header">
+            <button type="button" id="lb-close" class="lb-btn" aria-label="Хаах">✕ Хаах (Esc)</button>
+        </div>
+        <img id="lb-img" class="lb-img" src="" alt="">
+        <div class="lb-footer">
+            <button type="button" id="lb-prev" class="lb-btn">← Өмнөх</button>
+            <p id="lb-caption"></p>
+            <button type="button" id="lb-next" class="lb-btn">Дараах →</button>
+        </div>
+    </dialog>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
