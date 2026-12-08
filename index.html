@@ -2,14 +2,22 @@
 <html lang="mn">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=lab8/tailwind.html">
-    <title>Лаборатори 8 руу шилжиж байна...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 8 - Bootstrap ба Tailwind CSS</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #f8fafc; }
+        .box { background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; }
+        .btn { display: inline-block; margin: 10px; padding: 14px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 8px; font-weight: bold; }
+        .btn.tw { background: #0f172a; }
+    </style>
 </head>
 <body>
-    <p>Сонгож орно уу: 
-        <a href="lab8/bootstrap.html">Bootstrap хувилбар</a> | 
-        <a href="lab8/tailwind.html">Tailwind хувилбар</a>
-    </p>
+    <div class="box">
+        <h1>Лаборатори 8: PhotoPortal</h1>
+        <p>Үзэх хувилбараа сонгоно уу:</p>
+        <a href="lab8/bootstrap.html" class="btn">1. Bootstrap 5 Хувилбар</a>
+        <a href="lab8/tailwind.html" class="btn tw">2. Tailwind CSS Хувилбар</a>
+    </div>
 </body>
 </html>
 
