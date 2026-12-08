@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаб 12 - Асинхрон Сугалаа Шалгагч</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Сугалааны дугаар шалгагч (Лаб 12)</h1>
+        <p class="sub">Хожлын дугаар: <b>777777, 123456, 888888</b> | Серверийн алдаа: <b>999999</b> | Буруу формат: <b>12a</b></p>
+
+        <form id="lottery-form">
+            <textarea id="tickets-input" rows="3" placeholder="6 оронтой дугааруудаа зай эсвэл таслалаар тусгаарлан оруулна уу...">777777, 123456, 111111, 999999, 12ab</textarea>
+            <div class="row">
+                <label for="limit-select">Зэрэгцээ хүсэлт (limit):</label>
+                <select id="limit-select">
+                    <option value="1">1 (Дараалан)</option>
+                    <option value="3" selected>3 (Гурваар)</option>
+                    <option value="5">5 (Бүгдийг зэрэг)</option>
+                </select>
+                <button type="submit" id="check-btn" class="primary">Шалгах</button>
+                <button type="button" id="cancel-btn" class="danger" disabled>Цуцлах</button>
+            </div>
+        </form>
+
+        <div class="status-bar">
+            <span id="status-text">Бэлэн</span>
+            <span id="elapsed-time">Хугацаа: 0 ms</span>
+        </div>
+
+        <ul id="results-list" class="results-list"></ul>
+
+        <section class="bench-box">
+            <h2>Хугацааны харьцуулалт (5 дугаар x 300ms)</h2>
+            <button type="button" id="benchmark-btn">5 дугаараар туршилт хийх</button>
+            <p id="benchmark-output" class="bench-out"></p>
+        </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
