@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаб 10 - Зургийн цомог (OOP & Array Methods)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>PhotoPortal — Лаб 10</h1>
+            <span id="stats">Нийт зураг: 0 | Нийт Like: 0</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Зургийн нэр эсвэл газраар хайх...">
+            <select id="place-select">
+                <option value="all">Бүх газар</option>
+                <option value="Улаанбаатар">Улаанбаатар</option>
+                <option value="Хөвсгөл">Хөвсгөл</option>
+                <option value="Баян-Өлгий">Баян-Өлгий</option>
+                <option value="Дундговь">Дундговь</option>
+            </select>
+            <label style="display:flex; align-items:center; gap:6px;">
+                <input type="checkbox" id="sort-likes"> Like-аар эрэмбэлэх
+            </label>
+        </div>
+
+        <h2>⭐ Онцлох 3 зураг (FeaturedAlbum)</h2>
+        <div id="featured-grid" class="grid"></div>
+
+        <h2>Бүх зургийн цомог</h2>
+        <div id="gallery-grid" class="grid"></div>
+
+        <section class="add-box">
+            <h2>Шинэ зураг нэмэх (Album.add)</h2>
+            <form id="add-photo-form" class="add-form" novalidate>
+                <input type="text" id="new-title" placeholder="Зургийн нэр (2–50 тэмдэгт)">
+                <input type="text" id="new-place" placeholder="Газрын нэр (Жишээ: Архангай)">
+                <input type="date" id="new-date">
+                <button type="submit" class="like-btn">Цомогт нэмэх</button>
+            </form>
+            <p id="add-error" class="error"></p>
+        </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
