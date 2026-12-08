@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="mn" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаб 9 - Зургийн цомог & Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="#" class="logo">PhotoPortal (Лаб 9)</a>
+            <button id="theme-toggle" class="theme-btn"><span id="theme-text">Dark горим</span></button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="gallery">
+            <h1>Миний зургийн цомог</h1>
+            <div class="gallery-grid">
+                <div class="photo-card"><img src="img/photo1.jpg" alt="Зураг 1"><h3>Хөвсгөл нуурын өглөө</h3></div>
+                <div class="photo-card"><img src="img/photo2.jpg" alt="Зураг 2"><h3>Алтай таван богд</h3></div>
+                <div class="photo-card"><img src="img/photo3.jpg" alt="Зураг 3"><h3>Улаанбаатарын үдэш</h3></div>
+            </div>
+        </section>
+
+        <section class="feedback-section">
+            <h2>Санал хүсэлт илгээх</h2>
+            <p class="sub">Бүх талбарыг JavaScript validation дүрмийн дагуу бөглөнө үү.</p>
+
+            <form id="feedback-form" novalidate>
+                <div class="form-group">
+                    <label for="user-name">Таны нэр (2–50 тэмдэгт, тоогүй)</label>
+                    <input type="text" id="user-name" placeholder="Жишээ: Бат-Эрдэнэ">
+                    <span class="error-msg" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-email">Имэйл хаяг</label>
+                    <input type="email" id="user-email" placeholder="Жишээ: bat@example.com">
+                    <span class="error-msg" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-password">Нууц үг (8+ тэмдэгт, үсэг ба тоо, зайгүй)</label>
+                    <input type="password" id="user-password" placeholder="Нууц үгээ оруулна уу">
+                    <span class="error-msg" id="password-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-message">Санал хүсэлт (10–500 тэмдэгт)</label>
+                    <textarea id="user-message" rows="4" placeholder="Таны санал хүсэлт..."></textarea>
+                    <span class="error-msg" id="message-error"></span>
+                </div>
+
+                <button type="submit" class="submit-btn">Илгээх</button>
+                <div class="success-msg" id="form-success">Таны санал хүсэлт амжилттай илгээгдлээ!</div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Бүх JS файлуудыг дарааллаар нь холбох -->
+    <script src="js/experiments.js"></script>
+    <script src="js/algorithms.js"></script>
+    <script src="js/validators.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
